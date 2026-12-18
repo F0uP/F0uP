@@ -2,10 +2,6 @@
 
 ### A master student in computer science at CAU Kiel
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=F0uP&label=Profile views&color=0e75b6&style=flat" alt="F0uP" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=F0uP" alt="F0uP" /></a> </p>
-
 - 🔭 I'm currently working on 
   - **BANDival - Modern Band-Management with focus on songs, setlists, calendar, discussions and rehearsal-workflows.**
   - **Masterthesis**
